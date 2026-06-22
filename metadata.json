@@ -1,0 +1,6 @@
+{
+  "name": "İzmir Ücretsiz Wi-Fi Haritası",
+  "description": "İzmir Büyükşehir Belediyesi ücretsiz WizmirNET wifi internet noktalarını harita üzerinde listeleyen, arama ve filtreleme sunan modern web uygulaması.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
